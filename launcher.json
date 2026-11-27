@@ -2,6 +2,7 @@
  "name": "VerseCraft",
  "icon": "🌌",
  "about": "Story engine: Workbench, StoryCraft, TaleCraft, RealmCraft",
+ "details": "A story engine in layers, from the Workbench up to whole worlds: StoryCraft, TaleCraft, RealmCraft and VerseCraft, starting from an arcade town.",
  "group": "Play and stories",
  "order": 10,
  "entry": "realmcraft/index.html",
