@@ -82,3 +82,7 @@ Photorealistic where we can. The paths lab is the gauge: real scanned materials 
 - launcher.json: this app's card in the Craft Hub (the launcher at /craft/: an expanding pie of every app, read from each folder's launcher.json)
 - The Craft rail (the bar down the left) has the Craft Hub at the top, back to /craft/ from any page
 - See every app: https://github.com/xoxide101
+
+## 2026-12-06 — Forma props
+- realmcraft/js/rc-forma.js: RC.Forma.make(name or code) → a solid three.js model from Forma-Pipe (the shared craft-forma.js engine). Six props: millstone, cart wheel, bell, mill cog, inn sign, water trough (all checked watertight).
+- realmcraft/lab/forma.html: the workbench (all props on the ground, edit the code, Rebuild). Nothing in the town uses them yet: the user decides where they go.
